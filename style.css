@@ -1,0 +1,26 @@
+body{
+    background-color: peachpuff;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+nav ul{
+    background-color: sandybrown;
+    border: 3px white solid;
+    border-radius: 16px;
+    padding: 10px;
+}
+nav ul li{
+    display: inline;
+    margin: 10px;
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+
+    
+}
+nav ul li a{
+    text-decoration: none;
+    color: olive;
+    font-size: 15px;
+    
+}
